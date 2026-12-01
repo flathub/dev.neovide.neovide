@@ -40,8 +40,8 @@ modules:
         dest: skia/third_party/externals/freetype
       - type: git
         url: https://github.com/neovide/neovide
-        tag: 0.17.5
-        commit: 5f8ee3b04f383d0228771ad004ab339a22ccd1f7
+        tag: 0.17.6
+        commit: 89ef6d59254cd546e7f12ddf7ef75fe74575d095
         x-checker-data:
           type: git
           is-main-source: true

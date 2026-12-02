@@ -31,8 +31,8 @@ modules:
         path: dev.neovide.neovide.metainfo.xml
       - type: git
         url: https://github.com/rust-skia/skia
-        tag: m156.5
-        commit: 0746a1afaf750159e1a6aef29992980f4e293585
+        tag: m158.5
+        commit: d68edf7fee92f0b3ae2cc8157d276fe98462c62d
         dest: skia
       - type: git
         url: https://chromium.googlesource.com/chromium/src/third_party/freetype2.git

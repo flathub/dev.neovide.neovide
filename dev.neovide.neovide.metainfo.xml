@@ -34,9 +34,13 @@
   <url type="faq">https://neovide.dev/faq.html</url>
   <url type="vcs-browser">https://github.com/neovide/neovide</url>
   <releases>
+    <release version="0.17.7" date="2026-12-06">
+      <url type="details">https://github.com/neovide/neovide/releases/tag/0.17.7</url>
+      <description></description>
+    </release>
     <release version="0.17.6" date="2026-12-01">
       <url type="details">https://github.com/neovide/neovide/releases/tag/0.17.6</url>
-      <description></description>
+      <description/>
     </release>
     <release version="0.17.5" date="2026-11-28">
       <url type="details">https://github.com/neovide/neovide/releases/tag/0.17.5</url>
